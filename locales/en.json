@@ -1,0 +1,13 @@
+{
+  "typing-game-race": {
+    "title": "Typing Race",
+    "description": "Type the sentence as fast and accurately as possible!",
+    "startTyping": "Start typing here...",
+    "wpm": "WPM",
+    "accuracy": "Accuracy",
+    "raceComplete": "Race Complete!",
+    "completionMessage": "You typed at {wpm} WPM with {accuracy}% accuracy!",
+    "raceAgain": "Race Again",
+    "tip": "Tip: Focus on accuracy first, then speed. Press Enter or click 'Race Again' to try a new sentence."
+  }
+}

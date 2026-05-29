@@ -1,0 +1,13 @@
+{
+  "typing-game-race": {
+    "title": "타이핑 레이스",
+    "description": "문장을 최대한 빠르고 정확하게 입력하세요!",
+    "startTyping": "여기에 입력을 시작하세요...",
+    "wpm": "분당 타자수",
+    "accuracy": "정확도",
+    "raceComplete": "레이스 완료!",
+    "completionMessage": "{wpm} WPM, {accuracy}% 정확도로 입력했습니다!",
+    "raceAgain": "다시 도전",
+    "tip": "팁: 먼저 정확도에 집중하고, 그 다음 속도를 높이세요. Enter를 누르거나 '다시 도전'을 클릭하여 새 문장을 시도하세요."
+  }
+}
